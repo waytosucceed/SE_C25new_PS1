@@ -1,0 +1,241 @@
+{
+  "heading": "SE6Geometry",
+  "topics": [
+    {
+        "heading": "GEOMETRY",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": ["If two angles are supplementary and one angle is 49°, what is the other angle?"],
+    "options": [
+      { "text": "135°" },
+      { "text": "131°" },
+      { "text": "155°" },
+      { "text": "121°" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": ["Which of the following pairs are complementary?"],
+    "options": [
+      { "text": "45° and 45°" },
+      { "text": "53° and 37°" },
+      { "text": "61° and 29°" },
+      { "text": "All of the above" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 3,
+    "question": ["What is the measure of A and B in the given figure?"],
+    "options": [
+      { "text": "50° and 130°" },
+      { "text": "45° and 125°" },
+      { "text": "55° and 105°" },
+      { "text": "None of these" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/1.png"
+  },
+  {
+    "questionNo": 4,
+    "question": ["Two adjacent angles ∠XOY and ∠YOZ form a straight line. The measure of ∠YOZ is half the measure of ∠XOY. Also, ∠XOW = 60° is vertically opposite to ∠YOZ. What is the measure of ∠XOY?"],
+    "options": [
+      { "text": "20°" },
+      { "text": "30°" },
+      { "text": "50°" },
+      { "text": "120°" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 5,
+    "question": ["Measure of the shaded angle is"],
+    "options": [
+      { "text": "70°" },
+      { "text": "75°" },
+      { "text": "85°" },
+      { "text": "90°" }
+    ],
+    "answer": 3,
+    "image": "./assests/images/question/2.png"
+  },
+  {
+    "questionNo": 6,
+    "question": ["In the given figure, lines XY and MN intersect at O. If ∠POY = 90° and a:b = 2:3, then ∠XON is equal to"],
+    "options": [
+      { "text": "126°" },
+      { "text": "134°" },
+      { "text": "142°" },
+      { "text": "118°" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/3.png"
+  },
+  {
+    "questionNo": 7,
+    "question": ["What will be the angle, measured clockwise, from the hour hand to the minute hand at 6:10 AM?"],
+    "options": [
+      { "text": "125°" },
+      { "text": "135°" },
+      { "text": "140°" },
+      { "text": "145°" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "question": ["Ethan looks at a clock. The time is 3:00.<br>He checks again later and sees that the hour hand has moved clockwise by 90°.<br>What is the time now?"],
+    "options": [
+      { "text": "5:00" },
+      { "text": "6:00" },
+      { "text": "4:00" },
+      { "text": "7:00" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": ["Ava looks at a clock. The time is 9:00.<br>She notices the hour hand has moved clockwise by 150°.<br>What is the new time?"],
+    "options": [
+      { "text": "12:00" },
+      { "text": "1:00" },
+      { "text": "2:00" },
+      { "text": "3:00" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 10,
+    "question": ["What is the measure of the angle between the two pink  shaded angles in the below figure?"],
+    "options": [
+      { "text": "60°" },
+      { "text": "65°" },
+      { "text": "120.5°" },
+      { "text": "125°" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/6.png"
+  },
+  {
+    "questionNo": 11,
+    "question": ["What is the total measure of the angles which are not shaded in the below figure?"],
+    "options": [
+      { "text": "40°" },
+      { "text": "140°" },
+      { "text": "240°" },
+      { "text": "180°" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/7.png"
+  },
+  {
+    "questionNo": 12,
+    "question": ["Daniel looks at a clock. The time is 4:00.<br>He checks again later and sees that the hour hand has moved clockwise by 210°.<br>What is the time now?"],
+    "options": [
+      { "text": "9:00" },
+      { "text": "10:00" },
+      { "text": "11:00" },
+      { "text": "12:00" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 13,
+    "question": ["Zayn looks at a clock. The time is 4:00.<br>He looks at the clock again and notices that the hour hand has moved clockwise by 150°.<br>What is the time now?"],
+    "options": [
+      { "text": "4:00" },
+      { "text": "6:00" },
+      { "text": "9:00" },
+      { "text": "11:00" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 14,
+    "question": ["A clock shows 10:30 PM.<br>What is the size of the angle from the hour hand to the minute hand in the clockwise direction?"],
+    "options": [
+      { "text": "225°" },
+      { "text": "240°" },
+      { "text": "260°" },
+      { "text": "180°" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 15,
+    "question": ["Liam looks at a clock. The time is 2:00. He checks again later and sees that the hour hand has moved clockwise by 120°. What is the time now?"],
+    "options": [
+      { "text": "5:00" },
+      { "text": "6:00" },
+      { "text": "8:00" },
+      { "text": "10:00" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 16,
+    "question": ["Nina looks at a clock. The time is 1:00. She notices the hour hand has moved clockwise by 180°. What is the new time?"],
+    "options": [
+      { "text": "9:00" },
+      { "text": "7:00" },
+      { "text": "6:00" },
+      { "text": "10:00" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 17,
+    "question": ["A clock shows 6:20. What is the minor angle between the hour and minute hands?"],
+    "options": [
+      { "text": "50°" },
+      { "text": "60°" },
+      { "text": "70°" },
+      { "text": "80°" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 18,
+    "question": ["At 2:20 PM, what is the minor angle between the hour and minute hands?"],
+    "options": [
+      { "text": "30°" },
+      { "text": "40°" },
+      { "text": "50°" },
+      { "text": "60°" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 19,
+    "question": ["Laila is examining an old angle diagram where some markings have faded. Instead of numbers, points A, B, C, D, and E are labeled to represent key positions.<br> She knows the following facts: <ul style='text-align:start'><li>The angle between points A and B is equal to the angle between points B and C.</li><li> The angle from C to D is a right angle.</li><li> The angle between D and E is half the size of the angle between B and C.</li></ul> What is the total size of the angle between point A and point C?"],
+    "options": [
+      { "text": "72°" },
+      { "text": "86°" },
+      { "text": "92°" },
+      { "text": "136°" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/8.png"
+  },
+  {
+    "questionNo": 20,
+    "question": ["Sara is examining an old angle diagram where some markings have faded. Instead of numbers, points A, B, C, D, and E are labeled to represent key positions.<br> She knows the following facts: <ul style='text-align:start'><li>The angle between points A and B is equal to the angle between points B and C.</li><li> The angle from C to D is a right angle.</li><li> The angle between D and E is 4 times the size of the angle between B and C.</li></ul> What is the total size of the angle between point B and point D?"],
+    "options": [
+      { "text": "102°" },
+      { "text": "103°" },
+      { "text": "105°" },
+      { "text": "110°" }
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/9.png"
+  }
+]
+
+
+
+
+      }
+  ]
+}
